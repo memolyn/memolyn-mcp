@@ -1,0 +1,105 @@
+# Memolyn MCP server
+
+One shared memory for ChatGPT, Claude, Codex and Claude Code.
+
+Memolyn is a hosted (remote) MCP memory server. Connect each AI you use to one address, and they all read and save the same memory. Plan in one AI, build in another, and stop re-explaining your project in every new chat.
+
+- **Address:** `https://memolyn.ai/mcp`
+- **Website:** [memolyn.ai](https://memolyn.ai)
+- **MCP Registry name:** `ai.memolyn/memolyn`
+- **Price:** Free plan, no card needed. [Pricing](https://memolyn.ai/pricing)
+
+There is nothing to install or host. This repository holds the public documentation and the registry entry (`server.json`). The server itself is a hosted service; its source code is not in this repository.
+
+## What you get
+
+- **One memory, every AI.** A decision one AI saves can be found by the others.
+- **Shared with your team.** Memory lives in projects. In a team project, your teammates and the AI each of them connects read the same memory.
+- **Sign in, no API key to paste.** Memolyn uses OAuth: your AI opens Memolyn, you choose what to allow, and select Allow connection.
+- **You choose the access.** Memory read and write are separate permissions. Documents, meetings and tasks each need their own approval.
+- **Scoped to a project.** Every read and write names one project. If the project is unclear, the request fails instead of guessing.
+
+## Connect
+
+You need a Memolyn account. [Create one for free](https://memolyn.ai/start).
+
+### Claude
+
+1. In Claude, go to **Customize → Connectors**, select **Add**, then **Add custom connector**.
+2. Name it Memolyn, paste `https://memolyn.ai/mcp` and select **Continue**.
+3. Keep **Sign in now** and **Register automatically**, select **Add**, then **Allow connection** in Memolyn.
+
+A connector added on claude.ai also works in Claude Code on the same account. Full guide: [Connect Claude](https://memolyn.ai/integrations/claude).
+
+### ChatGPT
+
+1. In ChatGPT on the web, open Plugins, select **Add**, then **Add custom MCP server**.
+2. Name it Memolyn, paste `https://memolyn.ai/mcp`, keep OAuth, tick the risk notice and select **Create as a plugin**.
+3. Select **Install**, then **Allow connection** when Memolyn opens.
+
+ChatGPT and Codex share plugins, so Codex can use Memolyn too. The custom MCP option may be missing depending on your ChatGPT plan or workspace settings. Full guide: [Connect ChatGPT](https://memolyn.ai/integrations/chatgpt).
+
+### Claude Code
+
+```bash
+claude mcp add --transport http --scope user memolyn https://memolyn.ai/mcp
+```
+
+Then type `/mcp` in Claude Code, choose the server you added and sign in.
+
+### Codex
+
+```bash
+codex mcp add memolyn --url https://memolyn.ai/mcp
+```
+
+The connection is saved on that computer, so repeat the command on each computer you use.
+
+### Other MCP clients
+
+Any client that supports remote MCP servers over Streamable HTTP with OAuth can connect. Add `https://memolyn.ai/mcp` as a remote server and sign in when the client opens Memolyn.
+
+## Server details
+
+| | |
+| --- | --- |
+| Address | `https://memolyn.ai/mcp` |
+| Transport | Streamable HTTP |
+| Authentication | OAuth 2.1 with PKCE and dynamic client registration; personal access tokens also supported |
+| Discovery | `https://memolyn.ai/.well-known/oauth-protected-resource` |
+| Permissions (scopes) | `memory:read`, `memory:write`, `docs:read`, `docs:write`, `meetings:read`, `schedule:read`, `schedule:write` |
+
+## Tools
+
+| Area | Tools | What they do |
+| --- | --- | --- |
+| Projects | `workspace_list`, `workspace_resolve`, `memolyn_status` | List the projects you can see and pick one; check the connection |
+| Memory | `memory_recall`, `memory_remember`, `memory_remember_status`, `memory_list`, `memory_read`, `memory_graph`, `memory_conflict_decide`, `search`, `fetch` | Find, read and save memories in a chosen project, see how memories relate, and settle conflicting saves |
+| Documents | `docs_search`, `docs_read`, `docs_submit`, `docs_reply`, `docs_decide` | Find and read documents, and suggest edits that a person accepts |
+| Meetings | `meetings_search`, `meetings_read` | Find meetings and read their transcripts (no audio) |
+| Tasks | `schedule_tasks`, `schedule_task_update`, `schedule_task_delete` | List tasks, change status, due date or time block, and remove a task you asked to remove |
+
+Which tools your AI sees depends on the permissions you allow when you connect.
+
+## How memory gets in
+
+Memolyn remembers what your connected AIs save. It does not read your ChatGPT or Claude history on its own. After connecting, ask your AI to save something, for example:
+
+> Save to Memolyn: we decided to launch the beta in March.
+
+In a later chat, or in a different AI, ask:
+
+> What did we decide about the beta launch?
+
+## Your data
+
+- Export your memories and documents, or delete your account, at any time.
+- The AI providers listed in the [privacy policy](https://memolyn.ai/privacy) do not use your data for training.
+- You can disconnect any AI from Memolyn's settings.
+
+## Questions and problems
+
+- Guides: [MCP memory server guide](https://memolyn.ai/mcp-memory-server)
+- Something not working, or a client we should document? [Open an issue](https://github.com/otter-workspace-team/memolyn-mcp/issues).
+
+Please do not put private memory content, tokens or account details in an issue.
