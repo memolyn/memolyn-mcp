@@ -1,3 +1,21 @@
+<p align="center">
+  <a href="https://memolyn.ai"><img src="assets/banner.png" alt="Memolyn: one shared memory for ChatGPT, Claude, Codex and Claude Code. Server address https://memolyn.ai/mcp" width="100%"></a>
+</p>
+
+<p align="center">
+  <a href="https://registry.modelcontextprotocol.io/v0/servers?search=ai.memolyn/memolyn"><img src="https://img.shields.io/badge/MCP%20Registry-ai.memolyn%2Fmemolyn-191918" alt="MCP Registry: ai.memolyn/memolyn"></a>
+  <img src="https://img.shields.io/badge/transport-Streamable%20HTTP-4d8dff" alt="Transport: Streamable HTTP">
+  <img src="https://img.shields.io/badge/auth-OAuth%202.1-3dd68c" alt="Auth: OAuth 2.1">
+  <a href="https://memolyn.ai/pricing"><img src="https://img.shields.io/badge/plan-free%20to%20start-ffd12e" alt="Plan: free to start"></a>
+</p>
+
+<p align="center">
+  <a href="https://memolyn.ai/start"><b>Get started</b></a> ·
+  <a href="#connect">Connect</a> ·
+  <a href="#tools">Tools</a> ·
+  <a href="https://memolyn.ai/mcp-memory-server">Guide</a>
+</p>
+
 # Memolyn MCP server
 
 One shared memory for ChatGPT, Claude, Codex and Claude Code.
@@ -10,6 +28,10 @@ Memolyn is a hosted (remote) MCP memory server. Connect each AI you use to one a
 - **Price:** Free plan, no card needed. [Pricing](https://memolyn.ai/pricing)
 
 There is nothing to install or host. This repository holds the public documentation and the registry entry (`server.json`). The server itself is a hosted service; its source code is not in this repository.
+
+## How it works
+
+<p align="center"><img src="assets/how-it-works.png" alt="ChatGPT, Claude, Codex and Claude Code connect to one hosted Memolyn MCP server. What one AI saves, the others find, and your team can share it." width="100%"></p>
 
 ## What you get
 
