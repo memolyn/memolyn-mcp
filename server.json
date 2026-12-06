@@ -6,7 +6,7 @@
   "version": "0.6.2",
   "websiteUrl": "https://memolyn.ai",
   "repository": {
-    "url": "https://github.com/otter-workspace-team/memolyn-mcp",
+    "url": "https://github.com/memolyn/memolyn-mcp",
     "source": "github"
   },
   "icons": [

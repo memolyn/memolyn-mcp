@@ -125,6 +125,6 @@ In a later chat, or in a different AI, ask:
 ## Questions and problems
 
 - Guides: [MCP memory server guide](https://memolyn.ai/mcp-memory-server)
-- Something not working, or a client we should document? [Open an issue](https://github.com/otter-workspace-team/memolyn-mcp/issues).
+- Something not working, or a client we should document? [Open an issue](https://github.com/memolyn/memolyn-mcp/issues).
 
 Please do not put private memory content, tokens or account details in an issue.
