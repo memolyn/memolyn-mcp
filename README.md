@@ -41,7 +41,7 @@ There is nothing to install or host. This repository holds the public documentat
 - **Sign in, no API key to paste.** Memolyn uses OAuth: your AI opens Memolyn, you choose what to allow, and select Allow connection.
 - **You choose the access.** Memory read and write are separate permissions. Documents, meetings and tasks each need their own approval.
 - **Scoped to a project.** Every read and write names one project. If the project is unclear, the request fails instead of guessing.
-- **More than memory.** The same account includes Memolyn Docs, Meetings and Schedule, all on the same memory.
+- **More than memory.** The same account and plan include Memolyn Docs, Meetings and Schedule.
 
 ## Connect
 
