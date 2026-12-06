@@ -3,12 +3,25 @@
   "name": "ai.memolyn/memolyn",
   "title": "Memolyn",
   "description": "One shared memory for ChatGPT, Claude, Codex and other AI apps. Sign in with OAuth.",
-  "version": "0.6.1",
+  "version": "0.6.2",
   "websiteUrl": "https://memolyn.ai",
+  "repository": {
+    "url": "https://github.com/otter-workspace-team/memolyn-mcp",
+    "source": "github"
+  },
   "icons": [
-    { "src": "https://memolyn.ai/logo-512.png", "mimeType": "image/png", "sizes": ["512x512"] }
+    {
+      "src": "https://memolyn.ai/logo-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
   ],
   "remotes": [
-    { "type": "streamable-http", "url": "https://memolyn.ai/mcp" }
+    {
+      "type": "streamable-http",
+      "url": "https://memolyn.ai/mcp"
+    }
   ]
 }
