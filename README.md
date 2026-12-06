@@ -25,7 +25,7 @@ Memolyn is a hosted (remote) MCP memory server. Connect each AI you use to one a
 - **Address:** `https://memolyn.ai/mcp`
 - **Website:** [memolyn.ai](https://memolyn.ai)
 - **MCP Registry name:** `ai.memolyn/memolyn`
-- **Price:** Free plan, no card needed. [Pricing](https://memolyn.ai/pricing)
+- **Price:** Free $0, no card needed. Pro $12 per person a month. [Pricing](https://memolyn.ai/pricing)
 
 There is nothing to install or host. This repository holds the public documentation and the registry entry (`server.json`). The server itself is a hosted service; its source code is not in this repository.
 
@@ -36,10 +36,12 @@ There is nothing to install or host. This repository holds the public documentat
 ## What you get
 
 - **One memory, every AI.** A decision one AI saves can be found by the others.
+- **Made for everyone who uses AI, not only developers.** Connect from the ChatGPT and Claude apps by signing in. No terminal, no config file.
 - **Shared with your team.** Memory lives in projects. In a team project, your teammates and the AI each of them connects read the same memory.
 - **Sign in, no API key to paste.** Memolyn uses OAuth: your AI opens Memolyn, you choose what to allow, and select Allow connection.
 - **You choose the access.** Memory read and write are separate permissions. Documents, meetings and tasks each need their own approval.
 - **Scoped to a project.** Every read and write names one project. If the project is unclear, the request fails instead of guessing.
+- **More than memory.** The same account includes Memolyn Docs, Meetings and Schedule, all on the same memory.
 
 ## Connect
 
@@ -116,7 +118,8 @@ In a later chat, or in a different AI, ask:
 ## Your data
 
 - Export your memories and documents, or delete your account, at any time.
-- The AI providers listed in the [privacy policy](https://memolyn.ai/privacy) do not use your data for training.
+- Not used for training: the [privacy policy](https://memolyn.ai/privacy) lists every AI provider Memolyn sends content to, and none of them uses it for training.
+- Connections are encrypted, stored data is encrypted, and every request is checked against your account and the project it names.
 - You can disconnect any AI from Memolyn's settings.
 
 ## Questions and problems
