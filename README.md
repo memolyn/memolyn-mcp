@@ -128,3 +128,7 @@ In a later chat, or in a different AI, ask:
 - Something not working, or a client we should document? [Open an issue](https://github.com/memolyn/memolyn-mcp/issues).
 
 Please do not put private memory content, tokens or account details in an issue.
+
+## License
+
+The files in this repository (documentation, `server.json` and images) are under the [MIT License](LICENSE). The Memolyn name and logo are not covered by this license. The hosted Memolyn service and its source code are not part of this repository.
