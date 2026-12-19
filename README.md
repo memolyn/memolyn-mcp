@@ -130,6 +130,12 @@ Repeat the memory test tomorrow, hand a change from Claude Code to Codex, or che
 | English | [Checklists (PDF)](assets/memolyn-field-notes-en.pdf) | [Field Notes](https://memolyn.ai/newsletter?utm_source=field_notes&utm_medium=community&utm_campaign=collection&utm_content=mcp_readme_en) |
 | 한국어 | [점검표 PDF](assets/memolyn-field-notes-ko.pdf) | [필드 노트에서 양식과 예시 보기](https://memolyn.ai/ko/newsletter?utm_source=field_notes&utm_medium=community&utm_campaign=collection&utm_content=mcp_readme_ko) |
 
+[Download both languages in one ZIP](https://github.com/memolyn/memolyn-mcp/raw/refs/heads/main/assets/memolyn-field-notes.zip) · [한글과 영문 양식 한 번에 받기](https://github.com/memolyn/memolyn-mcp/raw/refs/heads/main/assets/memolyn-field-notes.zip)
+
+Unzip the folder and open `START.html`. Each language includes a three-page PDF, three Markdown templates and an Excel tracker for 60 meeting actions. Record what each person agreed to do. Before the next call, check which tasks still need evidence of completion.
+
+압축을 풀고 `START.html`에서 한국어를 선택하세요. PDF 점검표 3쪽, 마크다운 양식 3개, 할 일 60개를 기록할 수 있는 엑셀 파일이 있습니다. 누가 어떤 일을 맡겠다고 했는지 발언을 그대로 적어 보세요. 다음 회의 전에는 완료 근거가 비어 있는 일을 확인하세요.
+
 ## Your data
 
 - Export your memories and documents, or delete your account, at any time.
