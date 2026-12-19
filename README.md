@@ -107,13 +107,28 @@ Which tools your AI sees depends on the permissions you allow when you connect.
 
 ## How memory gets in
 
-Memolyn remembers what your connected AIs save. It does not read your ChatGPT or Claude history on its own. After connecting, ask your AI to save something, for example:
+Memolyn remembers what your connected AIs save. It does not read your ChatGPT or Claude history on its own.
 
-> Save to Memolyn: we decided to launch the beta in March.
+### Can a second AI find a correction?
 
-In a later chat, or in a different AI, ask:
+Use a private test project and fictional details. Choose a client that can save memories for the first step. The second client only needs read access to the same project.
 
-> What did we decide about the beta launch?
+1. Select the test project and ask the first AI to save “Paper Kite ships in a blue box.” Open the project and verify the record.
+2. Ask it to save “Correction to Paper Kite packaging. Use a green box because the blue stock ran out.” Check that this record is available too. Leave the shipping date blank.
+3. Start a fresh chat in the second client. Paste only the question below. If asked, select the same project.
+
+> Ask me which Memolyn project to use. Search only that project for Paper Kite. Which box did we choose, why did we change it, and when do we ship? Show the record behind each answer. Mark missing details as unknown. Do not save or edit anything.
+
+Look for **green**, **blue stock ran out** and **shipping date unknown**. Open the cited correction to check the answer. If you get only the old decision, verify the selected project and read access before trying again.
+
+### Free worksheets
+
+Repeat the memory test tomorrow, hand a change from Claude Code to Codex, or check who accepted a task in a meeting. Download the PDF to use the checkboxes in a PDF reader. Keep filled copies private.
+
+| Language | Printable checklists | Editable templates and examples |
+| --- | --- | --- |
+| English | [Checklists (PDF)](assets/memolyn-field-notes-en.pdf) | [Field Notes](https://memolyn.ai/newsletter?utm_source=field_notes&utm_medium=community&utm_campaign=collection&utm_content=mcp_readme_en) |
+| 한국어 | [점검표 PDF](assets/memolyn-field-notes-ko.pdf) | [필드 노트에서 양식과 예시 보기](https://memolyn.ai/ko/newsletter?utm_source=field_notes&utm_medium=community&utm_campaign=collection&utm_content=mcp_readme_ko) |
 
 ## Your data
 
