@@ -148,6 +148,27 @@ Unzip the folder and open `START.html`. Each language includes a three-page chec
 - Connections are encrypted, stored data is encrypted, and every request is checked against your account and the project it names.
 - You can disconnect any AI from Memolyn's settings.
 
+## FAQ
+
+### Can ChatGPT and Claude share memory?
+
+Their built-in memories stay separate. Connect both to Memolyn and choose the same project in each chat. A decision saved from ChatGPT can then be found from Claude, and the reverse. [Share memory between ChatGPT and Claude](https://memolyn.ai/guides/share-memory-chatgpt-claude?utm_source=field_notes&utm_medium=community&utm_campaign=collection&utm_content=mcp_readme_en)
+
+### Does Memolyn copy my ChatGPT or Claude history?
+
+No. It keeps what your connected AIs save when you ask them to. To move a few facts once, use the [ChatGPT to Claude checklist](https://memolyn.ai/guides/chatgpt-to-claude-memory?utm_source=field_notes&utm_medium=community&utm_campaign=collection&utm_content=mcp_readme_en).
+
+### Can Claude Code and Codex continue the same project?
+
+Yes. Connect both to Memolyn and work in one project. Save the decision and its reason before you switch, then ask the next agent a question that leaves the answer out. The [handoff template](https://memolyn.ai/guides/claude-code-codex-handoff?utm_source=field_notes&utm_medium=community&utm_campaign=collection&utm_content=mcp_readme_en) lists what to carry over.
+
+### What does it cost?
+
+Free costs $0 and needs no card. Pro costs $12 per person a month, plus tax. Both plans have the same apps and features. Pro adds 20 GB of storage instead of 1 GB and about four times the weekly AI usage. [Compare plans](https://memolyn.ai/pricing?utm_source=field_notes&utm_medium=community&utm_campaign=collection&utm_content=mcp_readme_en)
+
+### Which apps can connect?
+
+ChatGPT and Claude connect through their official listings. Claude Code, Codex and other clients that support remote MCP over Streamable HTTP with OAuth can use `https://memolyn.ai/mcp`. [Setup steps](#connect)
 ## Questions and problems
 
 - Guides: [MCP memory server guide](https://memolyn.ai/mcp-memory-server)
