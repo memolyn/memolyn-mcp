@@ -11,7 +11,8 @@
 
 <p align="center">
   <a href="https://memolyn.ai/start"><b>Get started</b></a> ·
-  <a href="#connect">Connect</a> ·
+  <a href="https://chatgpt.com/plugins/plugin_asdk_app_6afebd67a3ec8191b287b113266dfada">ChatGPT plugin</a> ·
+  <a href="https://claude.ai/directory/connectors/memolyn">Claude connector</a> ·
   <a href="#tools">Tools</a> ·
   <a href="https://memolyn.ai/mcp-memory-server">Guide</a>
 </p>
@@ -36,7 +37,7 @@ There is nothing to install or host. This repository holds the public documentat
 ## What you get
 
 - **One memory, every AI.** A decision one AI saves can be found by the others.
-- **Connect from a chat.** Add the server address in a supported ChatGPT or Claude account, then sign in.
+- **Connect from a chat.** Choose the Memolyn listing in ChatGPT or Claude and review the access it requests.
 - **Shared with your team.** Memory lives in projects. In a team project, your teammates and the AI each of them connects read the same memory.
 - **Sign in, no API key to paste.** Memolyn uses OAuth: your AI opens Memolyn, you choose what to allow, and select Allow connection.
 - **Choose what each AI can do.** Reading memories, saving them and reading meeting transcripts each require permission.
@@ -45,23 +46,23 @@ There is nothing to install or host. This repository holds the public documentat
 
 ## Connect
 
-You need a Memolyn account. [Create one for free](https://memolyn.ai/start).
+[Open Memolyn in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6afebd67a3ec8191b287b113266dfada) · [Open Memolyn in Claude](https://claude.ai/directory/connectors/memolyn)
 
-### Claude
+1. Open the listing for your AI. Check that the developer is **Memolyn**, then select **Connect**.
+2. Sign in to Memolyn if asked. Review the requested access and select **Allow connection** if you agree.
+3. Start a new chat with Memolyn enabled. Ask it to check the connection before you share any project details.
 
-1. In Claude, go to **Customize → Connectors**, select **Add**, then **Add custom connector**.
-2. Name it Memolyn, paste `https://memolyn.ai/mcp` and select **Continue**.
-3. Keep **Sign in now** and **Register automatically**, select **Add**, then **Allow connection** in Memolyn.
+> Check my Memolyn connection. Can you read memories? Can you save them? Don't open a project or save anything.
 
-A connector added on claude.ai also works in Claude Code on the same account. Full guide: [Connect Claude](https://memolyn.ai/integrations/claude).
+Already connected? Try the [two-chat correction test](#can-a-second-ai-find-a-correction). If your organization manages access, check with its admin before adding another connection.
 
 ### ChatGPT
 
-1. In ChatGPT on the web, open Plugins, select **Add**, then **Add custom MCP server**.
-2. Name it Memolyn, paste `https://memolyn.ai/mcp`, keep OAuth, tick the risk notice and select **Create as a plugin**.
-3. Select **Install**, then **Allow connection** when Memolyn opens.
+If the plugin is already connected, keep it. [Check which memories ChatGPT can find](https://memolyn.ai/guides/mcp-memory-not-found#read).
 
-ChatGPT and Codex share plugins, so Codex can use Memolyn too. The custom MCP option may be missing depending on your ChatGPT plan or workspace settings. Full guide: [Connect ChatGPT](https://memolyn.ai/integrations/chatgpt).
+### Claude
+
+Use the same Claude account you use for your project. [Try a handoff from ChatGPT to Claude](https://memolyn.ai/guides/chatgpt-to-claude-memory).
 
 ### Claude Code
 
