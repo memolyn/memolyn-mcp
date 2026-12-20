@@ -36,12 +36,12 @@ There is nothing to install or host. This repository holds the public documentat
 ## What you get
 
 - **One memory, every AI.** A decision one AI saves can be found by the others.
-- **Made for everyone who uses AI, not only developers.** Connect from the ChatGPT and Claude apps by signing in. No terminal, no config file.
+- **Connect from a chat.** Add the server address in a supported ChatGPT or Claude account, then sign in.
 - **Shared with your team.** Memory lives in projects. In a team project, your teammates and the AI each of them connects read the same memory.
 - **Sign in, no API key to paste.** Memolyn uses OAuth: your AI opens Memolyn, you choose what to allow, and select Allow connection.
-- **You choose the access.** Memory read and write are separate permissions. Documents, meetings and tasks each need their own approval.
+- **Choose what each AI can do.** Reading memories, saving them and reading meeting transcripts each require permission.
 - **Scoped to a project.** Every read and write names one project. If the project is unclear, the request fails instead of guessing.
-- **More than memory.** The same account and plan include Memolyn Docs, Meetings and Schedule.
+- **Check a meeting decision.** If you give a client permission to read a transcript, ask it to quote the words behind a commitment.
 
 ## Connect
 
@@ -132,9 +132,13 @@ Repeat the memory test tomorrow, hand a change from Claude Code to Codex, or che
 
 [Download both languages in one ZIP](https://github.com/memolyn/memolyn-mcp/raw/refs/heads/main/assets/memolyn-field-notes.zip) · [한글과 영문 양식 한 번에 받기](https://github.com/memolyn/memolyn-mcp/raw/refs/heads/main/assets/memolyn-field-notes.zip)
 
-Unzip the folder and open `START.html`. Each language includes a three-page PDF, three Markdown templates and an Excel tracker for 60 meeting actions. Record what each person agreed to do. Before the next call, check which tasks still need evidence of completion.
+Unzip the folder and open `START.html`. Each language includes a three-page checklist, four Markdown templates and two Excel workbooks.
 
-압축을 풀고 `START.html`에서 한국어를 선택하세요. PDF 점검표 3쪽, 마크다운 양식 3개, 할 일 60개를 기록할 수 있는 엑셀 파일이 있습니다. 누가 어떤 일을 맡겠다고 했는지 발언을 그대로 적어 보세요. 다음 회의 전에는 완료 근거가 비어 있는 일을 확인하세요.
+- **Compare two chats.** Use the same question in each. Look for the corrected decision and a clear admission of what is unknown. Open the saved record to check the reason for the change. The workbook has room for 24 pairs.
+- **Switch tools.** Use the migration checklist to pick the facts you want to move. Keep your private review copy separate from the text you share.
+- **Follow up on a meeting.** Track up to 60 commitments. Keep the quote that shows who accepted each one.
+
+압축을 풀고 `START.html`에서 한국어를 선택하세요. PDF 점검표 3쪽, 마크다운 양식 4개, 엑셀 파일 2개가 들어 있습니다. 같은 질문에 대한 두 대화의 답변을 24쌍까지 비교하거나 회의에서 맡은 일 60건을 기록할 수 있어요. 다른 AI로 옮길 때는 점검표를 내 기기에 보관하고 검토한 문장만 공유하세요.
 
 ## Your data
 
