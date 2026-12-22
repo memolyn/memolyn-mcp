@@ -19,6 +19,8 @@
 
 # Memolyn MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-memolyn-memolyn-mcp-fc112c81/badge.svg)](https://www.tensorblock.co/mcp/servers/github-memolyn-memolyn-mcp-fc112c81)
+
 One shared memory for ChatGPT, Claude, Codex and Claude Code.
 
 Memolyn is a hosted (remote) MCP memory server. Connect each AI you use to one address, and they all read and save the same memory. Plan in one AI, build in another, and stop re-explaining your project in every new chat.
