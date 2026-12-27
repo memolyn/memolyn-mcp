@@ -28,7 +28,7 @@ Memolyn is a hosted (remote) MCP memory server. Connect each AI you use to one a
 - **Address:** `https://memolyn.ai/mcp`
 - **Website:** [memolyn.ai](https://memolyn.ai)
 - **MCP Registry name:** `ai.memolyn/memolyn`
-- **Price:** Free $0, no card needed. Pro $12 per person a month. [Pricing](https://memolyn.ai/pricing)
+- **Price** · Start free with no card. Pro costs $12 per month or $120 per year per person, plus tax. [Plans and team quotes](https://memolyn.ai/pricing?billing=annual&utm_source=field_notes&utm_medium=community&utm_campaign=collection&utm_content=mcp_readme_en)
 
 There is nothing to install or host. This repository holds the public documentation and the registry entry (`server.json`). The server itself is a hosted service; its source code is not in this repository.
 
@@ -166,7 +166,17 @@ Yes. Connect both to Memolyn and work in one project. Save the decision and its 
 
 ### What does it cost?
 
-Free costs $0 and needs no card. Pro costs $12 per person a month, plus tax. Both plans have the same apps and features. Pro adds 20 GB of storage instead of 1 GB and about four times the weekly AI usage. [Compare plans](https://memolyn.ai/pricing?utm_source=field_notes&utm_medium=community&utm_campaign=collection&utm_content=mcp_readme_en)
+Free includes 1 GB and needs no card. Pro includes 20 GB and about four times the weekly AI usage. Both give you the same features.
+
+In the US, Pro costs $12 per month or $120 per year per person, plus tax. Paying yearly saves $24. In South Korea, annual Pro is ₩159,000 including VAT. [Compare plans](https://memolyn.ai/pricing?billing=annual&utm_source=field_notes&utm_medium=community&utm_campaign=collection&utm_content=mcp_readme_en)
+
+### Can we test shared memory before buying seats?
+
+Yes. Try the [one-week pilot](https://memolyn.ai/guides/team-ai-memory-pilot?utm_source=field_notes&utm_medium=community&utm_campaign=collection&utm_content=mcp_readme_en) on Free with two to five people. In a shared test project, have one person save both [Paper Kite decisions](#can-a-second-ai-find-a-correction). The next day, ask a teammate to find the box color, the reason for the change and the shipping date. Check the source together. The color changed to green. The date is still unknown.
+
+### What would ten people pay on one invoice?
+
+Team billing starts in January 2027. For 10 to 49 people, the annual rate is $120 per person before tax. Ten seats cost $1,200 a year. For 50 or more, ask for a custom price. [Request a team quote](https://memolyn.ai/pricing?billing=annual&utm_source=field_notes&utm_medium=community&utm_campaign=collection&utm_content=mcp_readme_en#plan-team)
 
 ### Which apps can connect?
 
